@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sumedha Patil — Bio-data</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-theme">
+  <nav class="nav">
+    <div class="brand">Sumedha Patil</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html" class="active">Bio-data</a></li>
+    </ul>
+  </nav>
+
+  <main class="container fade-up">
+    <div class="content-col">
+      <section class="card">
+        <header class="section-header">
+          <h2>Bio-data</h2>
+          <div class="download-group">
+            <a href="biodata.html" download class="download-btn">Download</a>
+            <button id="downloadBiodataPdf" class="btn">Download PDF</button>
+            <button id="downloadBiodataDoc" class="btn outline">Download DOC</button>
+          </div>
+        </header>
+
+        <div class="biodata">
+          <table class="info-table">
+            <tr><th>Name</th><td>Sumedha Patil</td></tr>
+            <tr><th>Date of Birth</th><td>10/08/2003</td></tr>
+            <tr><th>Gender</th><td>Female</td></tr>
+            <tr><th>Father's Name</th><td>Kallappa Patil</td></tr>
+            <tr><th>Mother's Name</th><td>Laxmi Patil</td></tr>
+            <tr><th>Nationality</th><td>Indian</td></tr>
+            <tr><th>Religion</th><td>Hindu (Hanbhar)</td></tr>
+            <tr><th>Marital Status</th><td>Unmarried</td></tr>
+            <tr><th>Languages Known</th><td>Kannada, Marathi, Hindi</td></tr>
+            <tr><th>Hobbies</th><td>Drawing, Reading books</td></tr>
+            <tr><th>Address</th><td>#08 Patil Galli Singinkopa, q. Khanapur, Dist: Belagavi</td></tr>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <!-- footer content removed per request -->
+  </footer>
+
+  <!-- jsPDF for client-side PDF generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

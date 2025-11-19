@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sumedha Patil — Resume</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-theme">
+  <nav class="nav">
+    <div class="brand">Sumedha Patil</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html" class="active">Resume</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+    </ul>
+  </nav>
+
+  <main class="container fade-up">
+    <div class="content-col">
+      <section class="card">
+        <header class="section-header">
+          <h2>Resume</h2>
+          <div class="download-group">
+            <a href="resume.html" download class="download-btn">Download</a>
+            <button id="downloadResumePdf" class="btn">Download PDF</button>
+            <button id="downloadResumeDoc" class="btn outline">Download DOC</button>
+          </div>
+        </header>
+
+        <div class="resume">
+          <h3>Sumedha Patil</h3>
+          <p class="muted">patilsumedha707@gmail.com • +91 86183 96095</p>
+
+          <h4>Education</h4>
+          <p>Computer Science and Engineering</p>
+
+          <h4>Skills</h4>
+          <ul>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>HTML & CSS</li>
+          </ul>
+
+          <h4>Internship</h4>
+          <ul>
+            <li>Full stack development</li>
+            <li>Web development</li>
+          </ul>
+
+          <h4>Hobbies</h4>
+          <p>Reading books, Drawing</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <!-- footer content removed per request -->
+  </footer>
+
+  <!-- jsPDF for client-side PDF generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
